@@ -79,6 +79,101 @@ def normalize_zip(series: pd.Series) -> pd.Series:
     return s.str.extract(r"(\d{5})", expand=False)
 
 
+def apply_zip_corrections(
+    schools: pd.DataFrame,
+    corrections_path: Path | None,
+    output_dir: Path,
+) -> pd.DataFrame:
+    """
+    Apply explicitly documented school ZIP corrections before determining
+    whether each MassGIS SCHID has a unique ZIP.
+    """
+    if corrections_path is None:
+        return schools
+
+    corrections_path = Path(corrections_path)
+    if not corrections_path.exists():
+        raise FileNotFoundError(
+            f"ZIP correction file not found: {corrections_path}"
+        )
+
+    corrections = pd.read_csv(corrections_path, dtype="string")
+
+    required = [
+        "SCHID",
+        "Original_ZIPCODE",
+        "Corrected_ZIPCODE",
+        "Reason",
+        "Source",
+    ]
+    missing = [c for c in required if c not in corrections.columns]
+    if missing:
+        raise ValueError(
+            f"ZIP correction file missing required columns: {missing}"
+        )
+
+    corrections["SCHID"] = normalize_id(corrections["SCHID"], width=8)
+    corrections["Original_ZIPCODE"] = normalize_zip(
+        corrections["Original_ZIPCODE"]
+    )
+    corrections["Corrected_ZIPCODE"] = normalize_zip(
+        corrections["Corrected_ZIPCODE"]
+    )
+
+    out = schools.copy()
+    audit_rows = []
+
+    for _, corr in corrections.iterrows():
+        schid = corr["SCHID"]
+        original_zip = corr["Original_ZIPCODE"]
+        corrected_zip = corr["Corrected_ZIPCODE"]
+
+        target = (
+            out["SCHID"].eq(schid)
+            & out["ZIPCODE"].eq(original_zip)
+        )
+
+        n_matches = int(target.sum())
+
+        if n_matches == 0:
+            current = sorted(
+                out.loc[out["SCHID"].eq(schid), "ZIPCODE"]
+                .dropna()
+                .astype(str)
+                .unique()
+                .tolist()
+            )
+            raise ValueError(
+                f"ZIP correction did not match source data: "
+                f"SCHID={schid}, expected ZIP={original_zip}. "
+                f"Current ZIP values for this SCHID: {current}"
+            )
+
+        out.loc[target, "ZIPCODE"] = corrected_zip
+
+        audit_rows.append(
+            {
+                "SCHID": schid,
+                "Original_ZIPCODE": original_zip,
+                "Corrected_ZIPCODE": corrected_zip,
+                "Rows_Corrected": n_matches,
+                "Reason": corr["Reason"],
+                "Source": corr["Source"],
+            }
+        )
+
+    audit = pd.DataFrame(audit_rows)
+    audit.to_csv(
+        output_dir / "school_zip_corrections_applied.csv",
+        index=False,
+    )
+
+    print("\nMANUAL SCHOOL ZIP CORRECTIONS")
+    print(audit.to_string(index=False))
+
+    return out
+
+
 def inspect_mcas(path: Path, chunksize: int = 250_000) -> None:
     path = Path(path)
     if not path.exists():
@@ -110,7 +205,11 @@ def inspect_mcas(path: Path, chunksize: int = 250_000) -> None:
         print()
 
 
-def read_school_crosswalk(shp_path: Path, output_dir: Path):
+def read_school_crosswalk(
+    shp_path: Path,
+    output_dir: Path,
+    corrections_path: Path | None = None,
+):
     if gpd is None:
         raise ImportError(
             "geopandas is required. Install with:\n"
@@ -137,7 +236,17 @@ def read_school_crosswalk(shp_path: Path, output_dir: Path):
     schools = pd.DataFrame(schools[required].copy())
     schools["SCHID"] = normalize_id(schools["SCHID"], width=8)
     schools["ZIPCODE"] = normalize_zip(schools["ZIPCODE"])
-    schools.to_csv(output_dir / "massgis_school_crosswalk_cleaned.csv", index=False)
+
+    schools = apply_zip_corrections(
+        schools,
+        corrections_path=corrections_path,
+        output_dir=output_dir,
+    )
+
+    schools.to_csv(
+        output_dir / "massgis_school_crosswalk_cleaned.csv",
+        index=False,
+    )
 
     zip_counts = (
         schools.dropna(subset=["SCHID", "ZIPCODE"])
@@ -316,7 +425,9 @@ def build(args) -> None:
     out.mkdir(parents=True, exist_ok=True)
 
     schools_all, schools_safe, multi_zip_ids = read_school_crosswalk(
-        args.schools, out
+        args.schools,
+        out,
+        corrections_path=args.zip_corrections,
     )
 
     mcas = filter_mcas(
@@ -481,6 +592,15 @@ def main() -> None:
     p_build = sub.add_parser("build")
     p_build.add_argument("--mcas", required=True, type=Path)
     p_build.add_argument("--schools", required=True, type=Path)
+    p_build.add_argument(
+    "--zip-corrections",
+    type=Path,
+    default=None,
+    help=(
+        "Optional CSV of audited school ZIP corrections with columns "
+        "SCHID, Original_ZIPCODE, Corrected_ZIPCODE, Reason, Source."
+    ),
+    )
     p_build.add_argument("--year", required=True)
     p_build.add_argument("--all-students", required=True)
     p_build.add_argument("--math-code", default="MATH")

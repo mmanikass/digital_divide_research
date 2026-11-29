@@ -1,0 +1,2 @@
+SCHID,Original_ZIPCODE,Corrected_ZIPCODE,Reason,Source
+04940205,01249,02149,Source school ZIP is inconsistent with the school's Everett location; correction used for reproducible ZIP/ZCTA matching,Massachusetts DESE school/district address audit

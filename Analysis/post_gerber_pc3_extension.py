@@ -518,16 +518,18 @@ def create_3d_triplot(df, pca, scores, loadings, labels, out_html, title):
         vec = loadings.loc[feature, ["PC1", "PC2", "PC3"]].to_numpy(dtype=float) * scale
         fig.add_trace(
             go.Scatter3d(
-                x=[0, vec[0]], y=[0, vec[1]], z=[0, vec[2]],
-                mode="lines+text", name=DISPLAY_NAMES.get(feature, feature),
+                x=[0, vec[0]],
+                y=[0, vec[1]],
+                z=[0, vec[2]],
+                mode="lines",
+                name=DISPLAY_NAMES.get(feature, feature),
                 line=dict(width=5),
-                text=["", DISPLAY_NAMES.get(feature, feature)],
-                textposition="top center",
                 hovertemplate=(
                     f"{DISPLAY_NAMES.get(feature, feature)}<br>"
                     f"PC1 loading: {loadings.loc[feature, 'PC1']:.3f}<br>"
                     f"PC2 loading: {loadings.loc[feature, 'PC2']:.3f}<br>"
-                    f"PC3 loading: {loadings.loc[feature, 'PC3']:.3f}<extra></extra>"
+                    f"PC3 loading: {loadings.loc[feature, 'PC3']:.3f}"
+                    "<extra></extra>"
                 ),
                 showlegend=False,
             )
