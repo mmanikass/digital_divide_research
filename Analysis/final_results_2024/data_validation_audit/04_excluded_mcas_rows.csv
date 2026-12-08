@@ -1,0 +1,255 @@
+SY,DIST_CODE,DIST_NAME,ORG_CODE,ORG_NAME,ORG_TYPE,TEST_GRADE,SUBJECT_CODE,STU_GRP,M_PLUS_E_CNT,M_PLUS_E_PCT,STU_CNT,STU_PART_PCT,AVG_SCALED_SCORE,AVG_SGP,AVG_SGP_INCL,ACH_PERCENTILE,SUBJECT,Match_status
+2024,00350000,Boston,00350383,Frederick Pilot Middle School,Public School,06,ELA,All Students,13,17,78,97,471,44,72,8,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350383,Frederick Pilot Middle School,Public School,06,MATH,All Students,5,6,80,100,471,36,74,4,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350383,Frederick Pilot Middle School,Public School,07,ELA,All Students,8,8,105,98,466,48,81,4,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350383,Frederick Pilot Middle School,Public School,07,MATH,All Students,2,2,106,100,466,41,84,2,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350383,Frederick Pilot Middle School,Public School,08,ELA,All Students,4,3,118,99,461,47,87,2,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350383,Frederick Pilot Middle School,Public School,08,MATH,All Students,2,2,118,100,467,48,88,3,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350383,Frederick Pilot Middle School,Public School,08,SCI,All Students,2,2,118,100,465,,,2,Science,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,03,ELA,All Students,6,46,13,94,499,,,60,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,03,MATH,All Students,9,64,14,100,509,,,85,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,04,ELA,All Students,6,46,13,100,500,,12,74,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,04,MATH,All Students,9,69,13,100,506,,12,74,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,05,ELA,All Students,7,47,15,100,495,,15,56,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,05,MATH,All Students,7,47,15,100,499,,15,62,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,05,SCI,All Students,6,40,15,100,486,,,26,Science,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,06,ELA,All Students,3,20,15,100,477,,15,17,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350172,Philbrick Elementary School,Public School,06,MATH,All Students,2,13,15,100,475,,15,7,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,03,ELA,All Students,24,33,73,99,488,,,27,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,03,MATH,All Students,25,34,73,100,482,,,18,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,04,ELA,All Students,20,29,70,99,487,49,65,30,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,04,MATH,All Students,29,41,70,100,489,55,66,26,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,05,ELA,All Students,15,23,64,100,487,45,61,29,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,05,MATH,All Students,13,20,64,100,487,42,63,26,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,05,SCI,All Students,16,25,63,99,482,,,18,Science,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,06,ELA,All Students,21,40,53,100,486,55,52,35,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350052,Sumner Elementary School,Public School,06,MATH,All Students,15,28,53,100,488,56,52,34,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,03,ELA,All Students,3,8,38,100,471,,,2,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,03,MATH,All Students,3,8,38,100,472,,,5,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,04,ELA,All Students,8,23,35,100,480,68,23,13,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,04,MATH,All Students,9,26,35,100,484,63,23,17,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,05,ELA,All Students,7,16,45,100,473,45,34,2,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,05,MATH,All Students,5,11,45,100,477,41,35,6,Math,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,05,SCI,All Students,3,7,45,100,468,,,2,Science,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,06,ELA,All Students,2,7,29,100,460,45,24,1,ELA,ABSENT_FROM_MASSGIS
+2024,00350000,Boston,00350054,Taylor Elementary School,Public School,06,MATH,All Students,3,10,29,100,472,45,25,5,Math,ABSENT_FROM_MASSGIS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,03,ELA,All Students,115,59,196,100,504,,,78,ELA,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,03,MATH,All Students,128,65,196,100,507,,,81,Math,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,04,ELA,All Students,88,46,193,100,499,53,183,71,ELA,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,04,MATH,All Students,117,61,192,100,508,58,182,79,Math,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,05,ELA,All Students,119,62,191,100,507,67,180,87,ELA,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,05,MATH,All Students,123,64,191,100,508,66,180,86,Math,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,05,SCI,All Students,130,68,191,100,511,,,90,Science,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,06,ELA,All Students,124,64,194,100,511,72,186,91,ELA,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,06,MATH,All Students,133,69,194,100,513,77,187,94,Math,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,07,ELA,All Students,103,60,171,99,508,68,160,91,ELA,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,07,MATH,All Students,116,67,172,99,511,75,160,91,Math,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,08,ELA,All Students,123,68,181,98,511,60,167,88,ELA,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,08,MATH,All Students,121,68,178,97,511,63,166,91,Math,MULTIPLE_ZIPS
+2024,04280000,Brooke Charter School (District),04280305,Brooke Charter School,Charter School,08,SCI,All Students,113,63,178,97,506,,,88,Science,MULTIPLE_ZIPS
+2024,00490000,Cambridge,00490040,Kennedy-Longfellow,Public School,03,ELA,All Students,3,14,22,94,481,,,11,ELA,ABSENT_FROM_MASSGIS
+2024,00490000,Cambridge,00490040,Kennedy-Longfellow,Public School,03,MATH,All Students,4,18,22,94,485,,,24,Math,ABSENT_FROM_MASSGIS
+2024,00490000,Cambridge,00490040,Kennedy-Longfellow,Public School,04,ELA,All Students,9,26,34,91,488,40,30,33,ELA,ABSENT_FROM_MASSGIS
+2024,00490000,Cambridge,00490040,Kennedy-Longfellow,Public School,04,MATH,All Students,14,41,34,95,492,38,32,35,Math,ABSENT_FROM_MASSGIS
+2024,00490000,Cambridge,00490040,Kennedy-Longfellow,Public School,05,ELA,All Students,2,8,26,100,481,39,21,13,ELA,ABSENT_FROM_MASSGIS
+2024,00490000,Cambridge,00490040,Kennedy-Longfellow,Public School,05,MATH,All Students,6,22,27,100,482,32,24,13,Math,ABSENT_FROM_MASSGIS
+2024,00490000,Cambridge,00490040,Kennedy-Longfellow,Public School,05,SCI,All Students,4,15,27,100,481,,,16,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010040,Annie Sullivan Middle School,Public School,06,ELA,All Students,41,48,85,99,499,48,81,69,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010040,Annie Sullivan Middle School,Public School,06,MATH,All Students,44,52,84,99,501,55,80,71,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010040,Annie Sullivan Middle School,Public School,07,ELA,All Students,62,54,115,98,503,61,109,83,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010040,Annie Sullivan Middle School,Public School,07,MATH,All Students,65,57,115,99,505,63,109,84,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010040,Annie Sullivan Middle School,Public School,08,ELA,All Students,69,65,106,97,508,54,101,85,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010040,Annie Sullivan Middle School,Public School,08,MATH,All Students,70,66,106,98,508,61,101,87,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010040,Annie Sullivan Middle School,Public School,08,SCI,All Students,57,54,106,98,502,,,79,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010012,Helen Keller Elementary,Public School,03,ELA,All Students,50,60,83,100,504,,,78,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010012,Helen Keller Elementary,Public School,03,MATH,All Students,52,63,83,100,510,,,87,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010012,Helen Keller Elementary,Public School,04,ELA,All Students,40,41,97,99,494,47,95,54,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010012,Helen Keller Elementary,Public School,04,MATH,All Students,56,58,97,99,503,47,95,66,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010012,Helen Keller Elementary,Public School,05,ELA,All Students,52,48,108,100,501,56,102,75,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010012,Helen Keller Elementary,Public School,05,MATH,All Students,62,57,108,100,504,54,103,76,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010012,Helen Keller Elementary,Public School,05,SCI,All Students,58,54,108,100,502,,,68,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010405,Horace Mann,Public School,06,ELA,All Students,78,59,132,99,506,44,132,81,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010405,Horace Mann,Public School,06,MATH,All Students,83,62,133,99,507,39,131,83,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010405,Horace Mann,Public School,07,ELA,All Students,75,54,138,100,503,48,137,83,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010405,Horace Mann,Public School,07,MATH,All Students,63,46,138,100,498,35,138,70,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010405,Horace Mann,Public School,08,ELA,All Students,77,70,110,99,510,58,110,87,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010405,Horace Mann,Public School,08,MATH,All Students,56,50,111,100,504,48,111,79,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010405,Horace Mann,Public School,08,SCI,All Students,74,67,111,100,506,,,88,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010013,JFK School,Public School,03,ELA,All Students,41,64,64,100,507,,,87,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010013,JFK School,Public School,03,MATH,All Students,50,78,64,100,518,,,96,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010013,JFK School,Public School,04,ELA,All Students,27,69,39,100,513,77,38,98,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010013,JFK School,Public School,04,MATH,All Students,37,95,39,100,523,76,38,99,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010013,JFK School,Public School,05,ELA,All Students,45,78,58,100,511,56,56,93,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010013,JFK School,Public School,05,MATH,All Students,47,81,58,100,516,62,56,97,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010013,JFK School,Public School,05,SCI,All Students,49,84,58,100,522,,,99,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010010,Jefferson Elementary,Public School,03,ELA,All Students,41,64,64,100,504,,,78,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010010,Jefferson Elementary,Public School,03,MATH,All Students,35,55,64,100,503,,,70,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010010,Jefferson Elementary,Public School,04,ELA,All Students,28,57,49,100,505,64,48,88,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010010,Jefferson Elementary,Public School,04,MATH,All Students,35,71,49,100,513,66,48,91,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010010,Jefferson Elementary,Public School,05,ELA,All Students,48,69,70,100,509,67,67,90,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010010,Jefferson Elementary,Public School,05,MATH,All Students,45,64,70,100,507,57,68,83,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010010,Jefferson Elementary,Public School,05,SCI,All Students,50,71,70,100,507,,,81,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010030,Oak Street Elementary,Public School,03,ELA,All Students,36,61,59,97,500,,,64,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010030,Oak Street Elementary,Public School,03,MATH,All Students,37,62,60,100,506,,,78,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010030,Oak Street Elementary,Public School,04,ELA,All Students,25,44,57,100,498,48,56,67,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010030,Oak Street Elementary,Public School,04,MATH,All Students,32,56,57,100,504,55,56,69,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010030,Oak Street Elementary,Public School,05,ELA,All Students,42,65,65,99,506,61,65,85,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010030,Oak Street Elementary,Public School,05,MATH,All Students,45,68,66,100,507,56,66,83,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010030,Oak Street Elementary,Public School,05,SCI,All Students,37,56,66,100,502,,,68,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010032,Parmenter,Public School,03,ELA,All Students,27,69,39,100,507,,,87,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010032,Parmenter,Public School,03,MATH,All Students,30,77,39,100,515,,,93,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010032,Parmenter,Public School,04,ELA,All Students,27,51,53,100,502,53,52,80,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010032,Parmenter,Public School,04,MATH,All Students,32,62,52,98,509,49,51,82,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010032,Parmenter,Public School,05,ELA,All Students,30,56,54,100,501,55,53,75,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010032,Parmenter,Public School,05,MATH,All Students,36,67,54,100,504,41,53,76,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010032,Parmenter,Public School,05,SCI,All Students,28,52,54,100,503,,,71,Science,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010310,Remington Middle,Public School,06,ELA,All Students,39,35,111,100,487,31,107,38,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010310,Remington Middle,Public School,06,MATH,All Students,48,43,111,100,495,36,108,54,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010310,Remington Middle,Public School,07,ELA,All Students,49,41,119,98,493,52,116,58,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010310,Remington Middle,Public School,07,MATH,All Students,62,52,119,98,500,59,116,74,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010310,Remington Middle,Public School,08,ELA,All Students,59,54,109,100,501,58,106,74,ELA,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010310,Remington Middle,Public School,08,MATH,All Students,63,58,109,100,505,64,108,82,Math,ABSENT_FROM_MASSGIS
+2024,01010000,Franklin,01010310,Remington Middle,Public School,08,SCI,All Students,52,48,109,100,497,,,68,Science,ABSENT_FROM_MASSGIS
+2024,06720000,Gateway,06720405,Gateway Regional Middle School,Public School,06,ELA,All Students,24,37,65,100,491,49,62,47,ELA,ABSENT_FROM_MASSGIS
+2024,06720000,Gateway,06720405,Gateway Regional Middle School,Public School,06,MATH,All Students,18,28,64,100,490,46,60,40,Math,ABSENT_FROM_MASSGIS
+2024,06720000,Gateway,06720405,Gateway Regional Middle School,Public School,07,ELA,All Students,8,14,58,100,477,27,50,17,ELA,ABSENT_FROM_MASSGIS
+2024,06720000,Gateway,06720405,Gateway Regional Middle School,Public School,07,MATH,All Students,9,16,57,98,483,36,51,29,Math,ABSENT_FROM_MASSGIS
+2024,06720000,Gateway,06720405,Gateway Regional Middle School,Public School,08,ELA,All Students,14,23,60,100,484,32,56,30,ELA,ABSENT_FROM_MASSGIS
+2024,06720000,Gateway,06720405,Gateway Regional Middle School,Public School,08,MATH,All Students,12,20,60,100,491,37,57,50,Math,ABSENT_FROM_MASSGIS
+2024,06720000,Gateway,06720405,Gateway Regional Middle School,Public School,08,SCI,All Students,16,27,60,100,492,,,52,Science,ABSENT_FROM_MASSGIS
+2024,04990000,Hampden Charter School of Science (District),04990305,Hampden Charter School of Science,Charter School,06,ELA,All Students,34,41,82,99,496,47,74,61,ELA,MULTIPLE_ZIPS
+2024,04990000,Hampden Charter School of Science (District),04990305,Hampden Charter School of Science,Charter School,06,MATH,All Students,25,30,83,100,492,42,75,46,Math,MULTIPLE_ZIPS
+2024,04990000,Hampden Charter School of Science (District),04990305,Hampden Charter School of Science,Charter School,07,ELA,All Students,19,22,86,100,483,44,82,32,ELA,MULTIPLE_ZIPS
+2024,04990000,Hampden Charter School of Science (District),04990305,Hampden Charter School of Science,Charter School,07,MATH,All Students,21,25,85,99,486,45,81,37,Math,MULTIPLE_ZIPS
+2024,04990000,Hampden Charter School of Science (District),04990305,Hampden Charter School of Science,Charter School,08,ELA,All Students,49,58,84,99,501,52,81,74,ELA,MULTIPLE_ZIPS
+2024,04990000,Hampden Charter School of Science (District),04990305,Hampden Charter School of Science,Charter School,08,MATH,All Students,31,37,84,99,497,57,81,65,Math,MULTIPLE_ZIPS
+2024,04990000,Hampden Charter School of Science (District),04990305,Hampden Charter School of Science,Charter School,08,SCI,All Students,34,40,84,99,494,,,59,Science,MULTIPLE_ZIPS
+2024,35160000,Hampden Charter School of Science West (District),35160305,Hampden Charter School of Science West,Charter School,06,ELA,All Students,18,30,60,100,492,49,52,49,ELA,ABSENT_FROM_MASSGIS
+2024,35160000,Hampden Charter School of Science West (District),35160305,Hampden Charter School of Science West,Charter School,06,MATH,All Students,24,40,60,100,496,60,53,56,Math,ABSENT_FROM_MASSGIS
+2024,35160000,Hampden Charter School of Science West (District),35160305,Hampden Charter School of Science West,Charter School,07,ELA,All Students,28,46,61,100,499,59,56,75,ELA,ABSENT_FROM_MASSGIS
+2024,35160000,Hampden Charter School of Science West (District),35160305,Hampden Charter School of Science West,Charter School,07,MATH,All Students,23,38,60,100,495,62,58,63,Math,ABSENT_FROM_MASSGIS
+2024,35160000,Hampden Charter School of Science West (District),35160305,Hampden Charter School of Science West,Charter School,08,ELA,All Students,41,67,61,100,508,52,51,85,ELA,ABSENT_FROM_MASSGIS
+2024,35160000,Hampden Charter School of Science West (District),35160305,Hampden Charter School of Science West,Charter School,08,MATH,All Students,30,49,61,100,498,51,50,68,Math,ABSENT_FROM_MASSGIS
+2024,35160000,Hampden Charter School of Science West (District),35160305,Hampden Charter School of Science West,Charter School,08,SCI,All Students,33,54,61,100,501,,,77,Science,ABSENT_FROM_MASSGIS
+2024,04190000,Helen Y. Davis Leadership Academy Charter Public (District),04190305,Helen Y. Davis Leadership Academy Charter Public School,Charter School,06,ELA,All Students,3,19,16,94,475,,8,13,ELA,ABSENT_FROM_MASSGIS
+2024,04190000,Helen Y. Davis Leadership Academy Charter Public (District),04190305,Helen Y. Davis Leadership Academy Charter Public School,Charter School,06,MATH,All Students,3,19,16,100,484,,8,23,Math,ABSENT_FROM_MASSGIS
+2024,04190000,Helen Y. Davis Leadership Academy Charter Public (District),04190305,Helen Y. Davis Leadership Academy Charter Public School,Charter School,07,ELA,All Students,1,3,37,90,474,47,35,11,ELA,ABSENT_FROM_MASSGIS
+2024,04190000,Helen Y. Davis Leadership Academy Charter Public (District),04190305,Helen Y. Davis Leadership Academy Charter Public School,Charter School,07,MATH,All Students,1,3,40,98,473,43,34,10,Math,ABSENT_FROM_MASSGIS
+2024,04190000,Helen Y. Davis Leadership Academy Charter Public (District),04190305,Helen Y. Davis Leadership Academy Charter Public School,Charter School,08,ELA,All Students,9,32,28,100,485,65,25,32,ELA,ABSENT_FROM_MASSGIS
+2024,04190000,Helen Y. Davis Leadership Academy Charter Public (District),04190305,Helen Y. Davis Leadership Academy Charter Public School,Charter School,08,MATH,All Students,3,11,28,100,483,59,26,27,Math,ABSENT_FROM_MASSGIS
+2024,04190000,Helen Y. Davis Leadership Academy Charter Public (District),04190305,Helen Y. Davis Leadership Academy Charter Public School,Charter School,08,SCI,All Students,2,8,25,89,477,,,15,Science,ABSENT_FROM_MASSGIS
+2024,01370000,Holyoke,01370320,Holyoke STEM Academy,Public School,06,ELA,All Students,3,3,88,97,463,28,80,2,ELA,ABSENT_FROM_MASSGIS
+2024,01370000,Holyoke,01370320,Holyoke STEM Academy,Public School,06,MATH,All Students,0,0,89,98,463,33,81,1,Math,ABSENT_FROM_MASSGIS
+2024,01370000,Holyoke,01370320,Holyoke STEM Academy,Public School,07,ELA,All Students,2,2,101,98,464,38,96,2,ELA,ABSENT_FROM_MASSGIS
+2024,01370000,Holyoke,01370320,Holyoke STEM Academy,Public School,07,MATH,All Students,2,2,98,95,466,45,92,2,Math,ABSENT_FROM_MASSGIS
+2024,01370000,Holyoke,01370320,Holyoke STEM Academy,Public School,08,ELA,All Students,3,3,87,95,465,38,79,3,ELA,ABSENT_FROM_MASSGIS
+2024,01370000,Holyoke,01370320,Holyoke STEM Academy,Public School,08,MATH,All Students,2,2,86,94,466,39,76,3,Math,ABSENT_FROM_MASSGIS
+2024,01370000,Holyoke,01370320,Holyoke STEM Academy,Public School,08,SCI,All Students,3,4,83,91,468,,,4,Science,ABSENT_FROM_MASSGIS
+2024,01420000,Hull,01420305,Memorial Middle,Public School,07,ELA,All Students,24,48,50,95,500,48,50,78,ELA,ABSENT_FROM_MASSGIS
+2024,01420000,Hull,01420305,Memorial Middle,Public School,07,MATH,All Students,21,42,50,95,497,52,50,69,Math,ABSENT_FROM_MASSGIS
+2024,01420000,Hull,01420305,Memorial Middle,Public School,08,ELA,All Students,30,61,49,98,504,59,49,79,ELA,ABSENT_FROM_MASSGIS
+2024,01420000,Hull,01420305,Memorial Middle,Public School,08,MATH,All Students,13,27,49,100,488,25,49,40,Math,ABSENT_FROM_MASSGIS
+2024,01420000,Hull,01420305,Memorial Middle,Public School,08,SCI,All Students,19,39,49,100,494,,,59,Science,ABSENT_FROM_MASSGIS
+2024,01490000,Lawrence,01490090,Francis M Leahy Middle,Public School,06,ELA,All Students,3,4,77,100,467,35,70,3,ELA,ABSENT_FROM_MASSGIS
+2024,01490000,Lawrence,01490090,Francis M Leahy Middle,Public School,06,MATH,All Students,3,4,77,100,475,50,73,7,Math,ABSENT_FROM_MASSGIS
+2024,01490000,Lawrence,01490090,Francis M Leahy Middle,Public School,07,ELA,All Students,5,5,100,100,465,36,97,3,ELA,ABSENT_FROM_MASSGIS
+2024,01490000,Lawrence,01490090,Francis M Leahy Middle,Public School,07,MATH,All Students,2,2,100,100,469,49,97,4,Math,ABSENT_FROM_MASSGIS
+2024,01490000,Lawrence,01490090,Francis M Leahy Middle,Public School,08,ELA,All Students,2,2,116,100,465,49,107,3,ELA,ABSENT_FROM_MASSGIS
+2024,01490000,Lawrence,01490090,Francis M Leahy Middle,Public School,08,MATH,All Students,11,9,116,100,476,59,106,12,Math,ABSENT_FROM_MASSGIS
+2024,01490000,Lawrence,01490090,Francis M Leahy Middle,Public School,08,SCI,All Students,3,3,115,99,471,,,7,Science,ABSENT_FROM_MASSGIS
+2024,01980000,Natick,01980031,Johnson,Public School,03,ELA,All Students,8,62,13,100,503,,,74,ELA,ABSENT_FROM_MASSGIS
+2024,01980000,Natick,01980031,Johnson,Public School,03,MATH,All Students,8,62,13,100,509,,,85,Math,ABSENT_FROM_MASSGIS
+2024,01980000,Natick,01980031,Johnson,Public School,04,ELA,All Students,22,71,31,100,507,57,31,93,ELA,ABSENT_FROM_MASSGIS
+2024,01980000,Natick,01980031,Johnson,Public School,04,MATH,All Students,23,74,31,100,508,38,31,79,Math,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,03,ELA,All Students,5,17,29,100,487,,,24,ELA,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,03,MATH,All Students,7,24,29,100,475,,,8,Math,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,04,ELA,All Students,5,14,37,100,480,32,34,13,ELA,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,04,MATH,All Students,13,35,37,100,488,42,34,24,Math,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,05,ELA,All Students,10,26,39,100,480,31,38,11,ELA,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,05,MATH,All Students,15,38,39,100,497,63,38,57,Math,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,05,SCI,All Students,12,31,39,100,487,,,29,Science,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,06,ELA,All Students,4,21,19,95,475,,19,13,ELA,ABSENT_FROM_MASSGIS
+2024,02090000,North Adams,02090015,Greylock,Public School,06,MATH,All Students,6,32,19,95,484,,19,23,Math,ABSENT_FROM_MASSGIS
+2024,02110000,North Andover,02110015,Kittredge,Public School,03,ELA,All Students,26,62,42,100,510,,,93,ELA,ABSENT_FROM_MASSGIS
+2024,02110000,North Andover,02110015,Kittredge,Public School,03,MATH,All Students,29,69,42,100,512,,,90,Math,ABSENT_FROM_MASSGIS
+2024,02110000,North Andover,02110015,Kittredge,Public School,04,ELA,All Students,24,52,46,100,503,49,33,83,ELA,ABSENT_FROM_MASSGIS
+2024,02110000,North Andover,02110015,Kittredge,Public School,04,MATH,All Students,32,71,45,98,512,40,31,89,Math,ABSENT_FROM_MASSGIS
+2024,02110000,North Andover,02110015,Kittredge,Public School,05,ELA,All Students,18,38,47,100,500,30,44,72,ELA,ABSENT_FROM_MASSGIS
+2024,02110000,North Andover,02110015,Kittredge,Public School,05,MATH,All Students,30,64,47,100,506,25,45,81,Math,ABSENT_FROM_MASSGIS
+2024,02110000,North Andover,02110015,Kittredge,Public School,05,SCI,All Students,25,53,47,100,503,,,71,Science,ABSENT_FROM_MASSGIS
+2024,07350000,North Middlesex,07350010,Ashby Elementary,Public School,03,ELA,All Students,17,46,37,97,497,,,55,ELA,ABSENT_FROM_MASSGIS
+2024,07350000,North Middlesex,07350010,Ashby Elementary,Public School,03,MATH,All Students,11,30,37,97,489,,,33,Math,ABSENT_FROM_MASSGIS
+2024,07350000,North Middlesex,07350010,Ashby Elementary,Public School,04,ELA,All Students,14,48,29,100,498,49,28,67,ELA,ABSENT_FROM_MASSGIS
+2024,07350000,North Middlesex,07350010,Ashby Elementary,Public School,04,MATH,All Students,11,38,29,100,497,58,28,49,Math,ABSENT_FROM_MASSGIS
+2024,02520000,Rockport,02520305,Rockport Middle,Public School,06,ELA,All Students,18,35,51,96,493,63,50,52,ELA,ABSENT_FROM_MASSGIS
+2024,02520000,Rockport,02520305,Rockport Middle,Public School,06,MATH,All Students,15,28,53,100,491,43,52,43,Math,ABSENT_FROM_MASSGIS
+2024,02520000,Rockport,02520305,Rockport Middle,Public School,07,ELA,All Students,31,60,52,100,507,64,51,90,ELA,ABSENT_FROM_MASSGIS
+2024,02520000,Rockport,02520305,Rockport Middle,Public School,07,MATH,All Students,23,44,52,100,497,33,52,69,Math,ABSENT_FROM_MASSGIS
+2024,02520000,Rockport,02520305,Rockport Middle,Public School,08,ELA,All Students,31,51,61,97,502,39,61,76,ELA,ABSENT_FROM_MASSGIS
+2024,02520000,Rockport,02520305,Rockport Middle,Public School,08,MATH,All Students,22,36,61,98,494,61,61,57,Math,ABSENT_FROM_MASSGIS
+2024,02520000,Rockport,02520305,Rockport Middle,Public School,08,SCI,All Students,37,62,60,97,503,,,81,Science,ABSENT_FROM_MASSGIS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,05,ELA,All Students,10,14,70,96,483,61,46,17,ELA,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,05,MATH,All Students,11,15,72,99,486,77,45,23,Math,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,05,SCI,All Students,12,16,73,100,480,,,14,Science,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,06,ELA,All Students,46,34,137,96,488,65,113,41,ELA,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,06,MATH,All Students,46,33,140,99,489,67,115,37,Math,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,07,ELA,All Students,33,19,171,97,484,53,144,34,ELA,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,07,MATH,All Students,42,25,171,98,485,60,142,34,Math,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,08,ELA,All Students,64,34,189,96,489,62,166,43,ELA,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,08,MATH,All Students,58,30,192,97,489,59,168,43,Math,MULTIPLE_ZIPS
+2024,04840000,Roxbury Preparatory Charter (District),04840505,Roxbury Preparatory Charter School,Charter School,08,SCI,All Students,51,26,193,98,483,,,29,Science,MULTIPLE_ZIPS
+2024,02810000,Springfield,02810335,Springfield Realization Academy,Public School,06,ELA,All Students,5,8,63,96,468,28,61,4,ELA,ABSENT_FROM_MASSGIS
+2024,02810000,Springfield,02810335,Springfield Realization Academy,Public School,06,MATH,All Students,3,5,62,99,472,27,61,5,Math,ABSENT_FROM_MASSGIS
+2024,02810000,Springfield,02810335,Springfield Realization Academy,Public School,07,ELA,All Students,6,11,57,96,469,33,54,7,ELA,ABSENT_FROM_MASSGIS
+2024,02810000,Springfield,02810335,Springfield Realization Academy,Public School,07,MATH,All Students,7,13,56,96,471,30,53,7,Math,ABSENT_FROM_MASSGIS
+2024,02810000,Springfield,02810335,Springfield Realization Academy,Public School,08,ELA,All Students,13,22,58,100,480,55,56,21,ELA,ABSENT_FROM_MASSGIS
+2024,02810000,Springfield,02810335,Springfield Realization Academy,Public School,08,MATH,All Students,11,19,58,100,482,53,56,25,Math,ABSENT_FROM_MASSGIS
+2024,02810000,Springfield,02810335,Springfield Realization Academy,Public School,08,SCI,All Students,7,12,58,100,475,,,11,Science,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910005,Clarke,Public School,03,ELA,All Students,19,56,34,92,504,,,78,ELA,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910005,Clarke,Public School,03,MATH,All Students,20,56,36,97,505,,,75,Math,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910005,Clarke,Public School,04,ELA,All Students,12,31,39,93,488,31,38,33,ELA,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910005,Clarke,Public School,04,MATH,All Students,15,38,39,93,493,23,39,39,Math,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910010,Hadley,Public School,03,ELA,All Students,35,59,59,100,503,,,74,ELA,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910010,Hadley,Public School,03,MATH,All Students,37,63,59,100,507,,,81,Math,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910010,Hadley,Public School,04,ELA,All Students,30,55,55,98,502,54,55,80,ELA,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910010,Hadley,Public School,04,MATH,All Students,34,62,55,98,505,37,55,71,Math,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910020,Stanley,Public School,03,ELA,All Students,23,55,42,100,504,,,78,ELA,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910020,Stanley,Public School,03,MATH,All Students,25,60,42,100,503,,,70,Math,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910020,Stanley,Public School,04,ELA,All Students,19,51,37,100,497,45,36,64,ELA,ABSENT_FROM_MASSGIS
+2024,02910000,Swampscott,02910020,Stanley,Public School,04,MATH,All Students,19,51,37,100,502,30,34,63,Math,ABSENT_FROM_MASSGIS
+2024,04800000,UP Academy Charter School of Boston (District),04800405,UP Academy Charter School of Boston,Charter School,06,ELA,All Students,4,10,40,100,471,41,36,8,ELA,ABSENT_FROM_MASSGIS
+2024,04800000,UP Academy Charter School of Boston (District),04800405,UP Academy Charter School of Boston,Charter School,06,MATH,All Students,10,26,39,98,488,72,37,34,Math,ABSENT_FROM_MASSGIS
+2024,04800000,UP Academy Charter School of Boston (District),04800405,UP Academy Charter School of Boston,Charter School,07,ELA,All Students,3,5,58,100,469,47,53,7,ELA,ABSENT_FROM_MASSGIS
+2024,04800000,UP Academy Charter School of Boston (District),04800405,UP Academy Charter School of Boston,Charter School,07,MATH,All Students,7,12,57,98,480,63,53,21,Math,ABSENT_FROM_MASSGIS
+2024,04800000,UP Academy Charter School of Boston (District),04800405,UP Academy Charter School of Boston,Charter School,08,ELA,All Students,13,26,50,94,479,49,47,19,ELA,ABSENT_FROM_MASSGIS
+2024,04800000,UP Academy Charter School of Boston (District),04800405,UP Academy Charter School of Boston,Charter School,08,MATH,All Students,6,12,52,98,474,40,51,9,Math,ABSENT_FROM_MASSGIS
+2024,04800000,UP Academy Charter School of Boston (District),04800405,UP Academy Charter School of Boston,Charter School,08,SCI,All Students,3,6,52,98,471,,,7,Science,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070305,Bird Middle,Public School,06,ELA,All Students,83,60,138,99,505,49,138,79,ELA,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070305,Bird Middle,Public School,06,MATH,All Students,89,65,136,98,509,58,135,87,Math,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070305,Bird Middle,Public School,07,ELA,All Students,60,47,128,100,498,43,127,72,ELA,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070305,Bird Middle,Public School,07,MATH,All Students,66,52,127,99,502,43,126,78,Math,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070305,Bird Middle,Public School,08,ELA,All Students,59,47,125,99,496,50,121,61,ELA,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070305,Bird Middle,Public School,08,MATH,All Students,62,50,125,99,502,52,121,76,Math,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070305,Bird Middle,Public School,08,SCI,All Students,43,34,125,99,494,,,59,Science,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070310,Eleanor N Johnson Middle,Public School,06,ELA,All Students,80,56,142,100,505,42,137,79,ELA,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070310,Eleanor N Johnson Middle,Public School,06,MATH,All Students,98,69,142,100,514,65,137,95,Math,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070310,Eleanor N Johnson Middle,Public School,07,ELA,All Students,50,38,132,100,493,42,129,58,ELA,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070310,Eleanor N Johnson Middle,Public School,07,MATH,All Students,64,49,131,99,502,39,128,78,Math,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070310,Eleanor N Johnson Middle,Public School,08,ELA,All Students,78,58,134,100,503,55,133,78,ELA,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070310,Eleanor N Johnson Middle,Public School,08,MATH,All Students,77,57,134,100,505,39,133,82,Math,ABSENT_FROM_MASSGIS
+2024,03070000,Walpole,03070310,Eleanor N Johnson Middle,Public School,08,SCI,All Students,63,47,134,100,498,,,71,Science,ABSENT_FROM_MASSGIS
+2024,03170000,Wellesley,03170050,Ernest F Upham,Public School,03,ELA,All Students,11,46,24,100,499,,,60,ELA,ABSENT_FROM_MASSGIS
+2024,03170000,Wellesley,03170050,Ernest F Upham,Public School,03,MATH,All Students,13,57,23,100,503,,,70,Math,ABSENT_FROM_MASSGIS
+2024,03170000,Wellesley,03170050,Ernest F Upham,Public School,04,ELA,All Students,13,59,22,100,508,51,20,94,ELA,ABSENT_FROM_MASSGIS
+2024,03170000,Wellesley,03170050,Ernest F Upham,Public School,04,MATH,All Students,13,59,22,100,511,48,20,87,Math,ABSENT_FROM_MASSGIS
+2024,03170000,Wellesley,03170050,Ernest F Upham,Public School,05,ELA,All Students,13,57,23,100,501,35,23,75,ELA,ABSENT_FROM_MASSGIS
+2024,03170000,Wellesley,03170050,Ernest F Upham,Public School,05,MATH,All Students,17,74,23,100,515,52,23,96,Math,ABSENT_FROM_MASSGIS
+2024,03170000,Wellesley,03170050,Ernest F Upham,Public School,05,SCI,All Students,17,74,23,100,517,,,96,Science,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250020,Abner Gibbs,Public School,03,ELA,All Students,13,43,30,100,496,,,51,ELA,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250020,Abner Gibbs,Public School,03,MATH,All Students,17,57,30,100,500,,,62,Math,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250020,Abner Gibbs,Public School,04,ELA,All Students,11,31,36,93,488,46,30,33,ELA,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250020,Abner Gibbs,Public School,04,MATH,All Students,16,42,38,98,494,37,35,42,Math,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250015,Franklin Ave,Public School,03,ELA,All Students,10,29,34,100,491,,,37,ELA,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250015,Franklin Ave,Public School,03,MATH,All Students,8,24,34,100,486,,,26,Math,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250015,Franklin Ave,Public School,04,ELA,All Students,11,28,40,100,487,47,36,30,ELA,ABSENT_FROM_MASSGIS
+2024,03250000,Westfield,03250015,Franklin Ave,Public School,04,MATH,All Students,10,25,40,100,488,46,36,24,Math,ABSENT_FROM_MASSGIS

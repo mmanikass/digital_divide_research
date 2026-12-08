@@ -1,0 +1,26 @@
+check,passed
+master unique five-digit ZIP,True
+master ZCTA name agrees,True
+primary unique five-digit ZIP,True
+primary ZCTA name agrees,True
+enriched unique five-digit ZIP,True
+enriched ZCTA name agrees,True
+master 412 rows,True
+primary 411 rows,True
+master-only ZIP is 02111,True
+enriched ZIPs equal primary,True
+primary features finite,True
+primary coordinates finite,True
+primary rates bounded,True
+primary MCAS percentages bounded,True
+enriched features finite,True
+enriched coordinates finite,True
+enriched rates bounded,True
+enriched MCAS percentages bounded,True
+master matches primary feature values,True
+enriched matches primary feature values,True
+Broadband_Rate count formula,True
+No_Computer_Rate count formula,True
+Computer_No_Internet_Rate count formula,True
+MCAS_Math_M_PLUS_E_PCT_ZIP count formula,True
+MCAS_ELA_M_PLUS_E_PCT_ZIP count formula,True

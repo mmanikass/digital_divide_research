@@ -1,0 +1,12 @@
+check,status,detail
+filtered source,PASS,9805 rows; 1346 IDs; /Users/manika/Desktop/digital_divide_archive_2026-11-29/test_outputs/mcas_zip_outputs_2024_corrected_test/mcas_filtered_before_zip_merge.csv
+explicit ZIP corrections,PASS,/Users/manika/Desktop/ML-Research/digital_divide_research/Analysis/school_zip_manual_corrections.csv
+school ZIP crosswalk counts,PASS,"{'SAFE_ONE_ZIP': 1309, 'ABSENT_FROM_MASSGIS': 34, 'MULTIPLE_ZIPS': 3}; 254 excluded MCAS rows"
+independent historical address verification,NOT_RUN,Supply independently sourced 2023–24 directory via --historical-directory; no historical address is assumed verified
+analysis representative points inside MA,PASS,411/411 inside
+analysis points inside same-code ZCTA,PASS,411/411 inside
+master ZCTA polygons intersect MA,PASS,412/412
+school points inside MA,PASS,1309/1309 campus records
+school points inside assigned ZCTA,REVIEW,"1264/1309; mismatch is a flag, not automatic ZIP correction"
+ACS estimates vs committed data,PASS,2466/2466 agree
+ACS MOE availability,REVIEW,"2440/2466 available; approximate ratio intervals, no PCA refit"

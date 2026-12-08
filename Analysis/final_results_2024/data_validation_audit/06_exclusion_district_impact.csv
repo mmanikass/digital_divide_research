@@ -1,0 +1,24 @@
+Match_status,DIST_NAME,rows
+ABSENT_FROM_MASSGIS,Boston,34
+ABSENT_FROM_MASSGIS,Cambridge,7
+ABSENT_FROM_MASSGIS,Franklin,56
+ABSENT_FROM_MASSGIS,Gateway,7
+ABSENT_FROM_MASSGIS,Hampden Charter School of Science West (District),7
+ABSENT_FROM_MASSGIS,Helen Y. Davis Leadership Academy Charter Public (District),7
+ABSENT_FROM_MASSGIS,Holyoke,7
+ABSENT_FROM_MASSGIS,Hull,5
+ABSENT_FROM_MASSGIS,Lawrence,7
+ABSENT_FROM_MASSGIS,Natick,4
+ABSENT_FROM_MASSGIS,North Adams,9
+ABSENT_FROM_MASSGIS,North Andover,7
+ABSENT_FROM_MASSGIS,North Middlesex,4
+ABSENT_FROM_MASSGIS,Rockport,7
+ABSENT_FROM_MASSGIS,Springfield,7
+ABSENT_FROM_MASSGIS,Swampscott,12
+ABSENT_FROM_MASSGIS,UP Academy Charter School of Boston (District),7
+ABSENT_FROM_MASSGIS,Walpole,14
+ABSENT_FROM_MASSGIS,Wellesley,7
+ABSENT_FROM_MASSGIS,Westfield,8
+MULTIPLE_ZIPS,Brooke Charter School (District),14
+MULTIPLE_ZIPS,Hampden Charter School of Science (District),7
+MULTIPLE_ZIPS,Roxbury Preparatory Charter (District),10

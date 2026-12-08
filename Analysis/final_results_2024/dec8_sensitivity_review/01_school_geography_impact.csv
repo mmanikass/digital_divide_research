@@ -1,0 +1,46 @@
+ORG_CODE,ORG_NAME,ZIPCODE,Actual_intersecting_ZCTA,MCAS_rows,student_test_record_counts
+00350072,Ellis Elementary School,02119,02121,9,256
+00350100,Mendell Elementary School,02119,02130,9,334
+00350154,Chittick Elementary School,02126,02136,9,174
+00350286,Quincy Elementary School,02111,02116,7,758
+00460040,Pierce,02446,02445,14,1005
+00490035,King Open,02139,02141,7,330
+00560025,Charles D Harrington,01863,01824,4,418
+00950011,Mary Fonseca Elementary School,02720,02723,7,579
+01000035,Barbieri Elementary,01701,01702,7,737
+01000050,Miriam F McCarthy School,01701,01702,7,563
+01000305,Fuller Middle,01701,01702,7,1171
+01100305,Grafton Middle,01519,01536,5,1112
+01490040,Francis M Leahy Elementary,01840,01841,7,484
+01490537,School for Exceptional Studies,01841,01840,3,36
+01600605,Dr. Janice Adie Day School,01851,01824,3,30
+01630605,Lynn Vocational Technical Institute,01902,01905,3,847
+02270008,Old Mill Pond,01069,01079,7,557
+02270505,Palmer High,01069,01079,7,604
+02360045,Robert T. Capeless Elementary School,01867,01201,7,171
+02430025,Charles A Bernazzani Elementary,02169,02170,7,380
+02810030,Elias Brookings,01105,01109,7,268
+02810315,Kiley Prep,01128,01118,7,529
+02810316,Kiley Academy,01128,01118,7,626
+03000005,Truro Central,02666,02652,7,76
+03070010,Boyden,02081,02071,7,436
+03070018,Old Post Road,02032,02081,7,582
+03080415,John W. McDevitt Middle School,02453,02452,7,1339
+03100017,Wareham Elementary School,02571,02538,4,629
+03170305,Wellesley Middle,02481,02482,7,2097
+03360005,Academy Avenue,02189,02188,7,360
+03360080,William Seach,02188,02189,7,396
+03370005,Whately Elementary,01093,01373,9,142
+03480020,Belmont Street Community,01605,01604,9,624
+03480050,Chandler Elementary Community,01609,01610,9,473
+03480055,Clark St Community,01606,01605,9,284
+03480177,Francis J McGrath Elementary,01605,01609,9,237
+03480200,Nelson Place,01605,01609,9,689
+03480285,University Pk Campus School,01610,01603,5,189
+04780505,Francis W. Parker Charter Essential School,01434,01432,5,317
+04920005,"Martin Luther King, Jr. Charter School of Excellence",01108,01118,7,400
+06160305,Ayer Shirley Regional Middle School,01464,01434,7,858
+06450005,Ezra H Baker Innovation School,02670,02660,2,126
+07200305,Narragansett Middle,01436,01468,7,845
+07200505,Narragansett Regional High,01436,01468,3,375
+35150205,Old Sturbridge Academy Charter Public School,01566,01518,14,522

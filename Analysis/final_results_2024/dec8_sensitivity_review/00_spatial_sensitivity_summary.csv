@@ -1,0 +1,17 @@
+metric,value
+matched_rows,9551
+flagged_school_IDs,45
+flagged_MCAS_rows_all_subjects,314
+flagged_MCAS_rows_Math_ELA,270
+postal_complete_education_ZIPs,412
+spatial_complete_education_ZCTAs,412
+original_model_n,411
+common_support_n,405
+original_model_ZIPs_lost,01069; 01093; 01436; 01863; 02666; 02670
+spatial_complete_outside_original_411,01079; 01536; 02071; 02111; 02538; 02652; 02660
+common_ZCTAs_with_any_education_change,52
+postal_refit_first3_variance,0.8028664773837036
+spatial_refit_first3_variance,0.8147827743504715
+postal_flag_count,11
+spatial_flag_count,11
+flag_overlap,10
